@@ -1,0 +1,15 @@
+{
+  "name": "mcq-microservices",
+  "version": "1.0.0",
+  "description": "MCQ microservices for Class 1-5 quiz app",
+  "scripts": {
+    "start": "concurrently \"npm run start:questions\" \"npm run start:session\" \"npm run start:gateway\"",
+    "start:questions": "cd question-service && npm start",
+    "start:session": "cd session-service && npm start",
+    "start:gateway": "cd api-gateway && npm start",
+    "install:all": "npm install && cd question-service && npm install && cd ../session-service && npm install && cd ../api-gateway && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,1822 @@
+{
+  "class1": {
+    "math": [
+      {
+        "id": "c1_m_1",
+        "question": "How many fingers are on one hand?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "5",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_2",
+        "question": "What comes after 9?",
+        "options": ["8", "10", "11", "7"],
+        "answer": "10",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_3",
+        "question": "What is 2 + 3?",
+        "options": ["4", "5", "6", "7"],
+        "answer": "5",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_4",
+        "question": "Which number is the biggest?",
+        "options": ["3", "7", "1", "5"],
+        "answer": "7",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_5",
+        "question": "How many sides does a triangle have?",
+        "options": ["2", "3", "4", "5"],
+        "answer": "3",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_6",
+        "question": "What is 5 - 2?",
+        "options": ["2", "3", "4", "1"],
+        "answer": "3",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_7",
+        "question": "How many days are in a week?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_8",
+        "question": "What is 1 + 1?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_9",
+        "question": "Which shape has 4 equal sides?",
+        "options": ["Triangle", "Circle", "Square", "Rectangle"],
+        "answer": "Square",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_m_10",
+        "question": "What is 4 + 4?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8",
+        "difficulty": "easy"
+      }
+    ],
+    "science": [
+      {
+        "id": "c1_s_1",
+        "question": "Which animal says 'Moo'?",
+        "options": ["Dog", "Cat", "Cow", "Hen"],
+        "answer": "Cow",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_2",
+        "question": "What do plants need to grow?",
+        "options": ["Sand", "Water", "Stone", "Ice"],
+        "answer": "Water",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_3",
+        "question": "Which is a fruit?",
+        "options": ["Potato", "Mango", "Carrot", "Onion"],
+        "answer": "Mango",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_4",
+        "question": "What do we use to see?",
+        "options": ["Ears", "Nose", "Eyes", "Hands"],
+        "answer": "Eyes",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_5",
+        "question": "Which animal lives in water?",
+        "options": ["Dog", "Cat", "Fish", "Cow"],
+        "answer": "Fish",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_6",
+        "question": "What gives us light during the day?",
+        "options": ["Moon", "Stars", "Sun", "Lamp"],
+        "answer": "Sun",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_7",
+        "question": "Which bird can talk?",
+        "options": ["Crow", "Parrot", "Sparrow", "Eagle"],
+        "answer": "Parrot",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_8",
+        "question": "What do we eat with?",
+        "options": ["Eyes", "Ears", "Mouth", "Nose"],
+        "answer": "Mouth",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_9",
+        "question": "Which animal gives us milk?",
+        "options": ["Lion", "Elephant", "Cow", "Tiger"],
+        "answer": "Cow",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_s_10",
+        "question": "Where do birds live?",
+        "options": ["Cave", "Nest", "House", "Pond"],
+        "answer": "Nest",
+        "difficulty": "easy"
+      }
+    ],
+    "english": [
+      {
+        "id": "c1_e_1",
+        "question": "Which is a vowel?",
+        "options": ["B", "C", "A", "D"],
+        "answer": "A",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_2",
+        "question": "What is the first letter of the alphabet?",
+        "options": ["B", "A", "C", "Z"],
+        "answer": "A",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_3",
+        "question": "Which word means a small child?",
+        "options": ["Old", "Baby", "Tall", "Run"],
+        "answer": "Baby",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_4",
+        "question": "Opposite of 'Big' is?",
+        "options": ["Tall", "Wide", "Small", "Long"],
+        "answer": "Small",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_5",
+        "question": "Which word is a color?",
+        "options": ["Book", "Red", "Table", "Chair"],
+        "answer": "Red",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_6",
+        "question": "How many vowels are in the alphabet?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "5",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_7",
+        "question": "Which word is an animal?",
+        "options": ["Apple", "Dog", "Blue", "Run"],
+        "answer": "Dog",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_8",
+        "question": "What letter comes after 'D'?",
+        "options": ["C", "E", "F", "B"],
+        "answer": "E",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_9",
+        "question": "Opposite of 'Day' is?",
+        "options": ["Sun", "Morning", "Night", "Light"],
+        "answer": "Night",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_e_10",
+        "question": "Which is a fruit name?",
+        "options": ["Run", "Jump", "Apple", "Sit"],
+        "answer": "Apple",
+        "difficulty": "easy"
+      }
+    ],
+    "hindi": [
+      {
+        "id": "c1_h_1",
+        "question": "'क' से शुरू होने वाला शब्द कौन सा है?",
+        "options": ["घर", "कमल", "पत्ता", "बस"],
+        "answer": "कमल",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_2",
+        "question": "हिंदी वर्णमाला का पहला अक्षर कौन सा है?",
+        "options": ["आ", "अ", "इ", "उ"],
+        "answer": "अ",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_3",
+        "question": "'फल' का मतलब क्या है?",
+        "options": ["Vegetable", "Fruit", "Flower", "Tree"],
+        "answer": "Fruit",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_4",
+        "question": "'सूरज' का मतलब क्या होता है?",
+        "options": ["Moon", "Star", "Sun", "Sky"],
+        "answer": "Sun",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_5",
+        "question": "गाय को हिंदी में क्या कहते हैं?",
+        "options": ["घोड़ा", "गाय", "कुत्ता", "बकरी"],
+        "answer": "गाय",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_6",
+        "question": "'पानी' का मतलब क्या है?",
+        "options": ["Fire", "Air", "Water", "Earth"],
+        "answer": "Water",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_7",
+        "question": "'माँ' का English में क्या मतलब है?",
+        "options": ["Father", "Mother", "Sister", "Brother"],
+        "answer": "Mother",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_8",
+        "question": "हिंदी में 'स्वर' कितने होते हैं?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "11",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_9",
+        "question": "'आम' क्या है?",
+        "options": ["सब्जी", "फल", "फूल", "पेड़"],
+        "answer": "फल",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_h_10",
+        "question": "1 को हिंदी में क्या कहते हैं?",
+        "options": ["दो", "तीन", "एक", "चार"],
+        "answer": "एक",
+        "difficulty": "easy"
+      }
+    ],
+    "gk": [
+      {
+        "id": "c1_g_1",
+        "question": "What color is the sky?",
+        "options": ["Red", "Green", "Blue", "Yellow"],
+        "answer": "Blue",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_2",
+        "question": "How many colors are in a rainbow?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_3",
+        "question": "Which is the largest animal on land?",
+        "options": ["Lion", "Elephant", "Giraffe", "Horse"],
+        "answer": "Elephant",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_4",
+        "question": "What do we celebrate on 26th January?",
+        "options": ["Diwali", "Holi", "Republic Day", "Independence Day"],
+        "answer": "Republic Day",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_5",
+        "question": "Which fruit is yellow and long?",
+        "options": ["Apple", "Orange", "Banana", "Grapes"],
+        "answer": "Banana",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_6",
+        "question": "What is our National Animal?",
+        "options": ["Lion", "Elephant", "Tiger", "Peacock"],
+        "answer": "Tiger",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_7",
+        "question": "Which vehicle runs on rail tracks?",
+        "options": ["Bus", "Car", "Aeroplane", "Train"],
+        "answer": "Train",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_8",
+        "question": "How many months are in a year?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "12",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_9",
+        "question": "Which is our National Bird?",
+        "options": ["Parrot", "Sparrow", "Peacock", "Eagle"],
+        "answer": "Peacock",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c1_g_10",
+        "question": "In which country do we live?",
+        "options": ["China", "Nepal", "India", "Pakistan"],
+        "answer": "India",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "class2": {
+    "math": [
+      {
+        "id": "c2_m_1",
+        "question": "What is 12 + 15?",
+        "options": ["25", "27", "26", "28"],
+        "answer": "27",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_2",
+        "question": "What is 20 - 8?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "12",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_3",
+        "question": "What is 5 × 2?",
+        "options": ["8", "9", "10", "11"],
+        "answer": "10",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_4",
+        "question": "How many sides does a square have?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "4",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_5",
+        "question": "What is 6 + 9?",
+        "options": ["13", "14", "15", "16"],
+        "answer": "15",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_6",
+        "question": "Which number is even?",
+        "options": ["3", "5", "7", "8"],
+        "answer": "8",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_7",
+        "question": "What is 4 × 3?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "12",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_8",
+        "question": "How many tens are in 50?",
+        "options": ["3", "4", "5", "6"],
+        "answer": "5",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_9",
+        "question": "What is half of 20?",
+        "options": ["5", "8", "10", "12"],
+        "answer": "10",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_m_10",
+        "question": "What is 3 × 3?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "9",
+        "difficulty": "easy"
+      }
+    ],
+    "science": [
+      {
+        "id": "c2_s_1",
+        "question": "Which part of a plant makes food?",
+        "options": ["Root", "Stem", "Leaf", "Flower"],
+        "answer": "Leaf",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_2",
+        "question": "What do we breathe?",
+        "options": ["Water", "Air", "Fire", "Sand"],
+        "answer": "Air",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_3",
+        "question": "Which planet do we live on?",
+        "options": ["Mars", "Venus", "Earth", "Jupiter"],
+        "answer": "Earth",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_4",
+        "question": "What is the color of grass?",
+        "options": ["Red", "Blue", "Green", "Yellow"],
+        "answer": "Green",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_5",
+        "question": "Which sense organ is used to smell?",
+        "options": ["Eye", "Ear", "Nose", "Tongue"],
+        "answer": "Nose",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_6",
+        "question": "What is a tadpole?",
+        "options": ["Baby Fish", "Baby Frog", "Baby Snake", "Baby Turtle"],
+        "answer": "Baby Frog",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_s_7",
+        "question": "Which insect makes honey?",
+        "options": ["Ant", "Mosquito", "Bee", "Butterfly"],
+        "answer": "Bee",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_8",
+        "question": "What do roots do?",
+        "options": ["Make food", "Absorb water", "Make flowers", "Give shade"],
+        "answer": "Absorb water",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_s_9",
+        "question": "How many legs does a spider have?",
+        "options": ["4", "6", "8", "10"],
+        "answer": "8",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_s_10",
+        "question": "Which is the nearest star to Earth?",
+        "options": ["Moon", "Mars", "Sun", "Venus"],
+        "answer": "Sun",
+        "difficulty": "easy"
+      }
+    ],
+    "english": [
+      {
+        "id": "c2_e_1",
+        "question": "What is the plural of 'cat'?",
+        "options": ["cates", "cats", "cat's", "catz"],
+        "answer": "cats",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_2",
+        "question": "Which is a noun?",
+        "options": ["Run", "Happy", "Table", "Quickly"],
+        "answer": "Table",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_3",
+        "question": "Opposite of 'hot' is?",
+        "options": ["Warm", "Cool", "Cold", "Mild"],
+        "answer": "Cold",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_4",
+        "question": "Which word is an action word (verb)?",
+        "options": ["Book", "Jump", "Blue", "Flower"],
+        "answer": "Jump",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_5",
+        "question": "Fill in the blank: She ___ to school every day.",
+        "options": ["go", "goes", "going", "gone"],
+        "answer": "goes",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_6",
+        "question": "Which sentence is correct?",
+        "options": ["He go school", "He goes to school", "He going school", "He gone school"],
+        "answer": "He goes to school",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_7",
+        "question": "What is the plural of 'box'?",
+        "options": ["boxs", "boxies", "boxes", "box"],
+        "answer": "boxes",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_8",
+        "question": "Which is an adjective?",
+        "options": ["Run", "Happy", "Table", "Jump"],
+        "answer": "Happy",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_9",
+        "question": "Opposite of 'up' is?",
+        "options": ["High", "Down", "Over", "Above"],
+        "answer": "Down",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_e_10",
+        "question": "Which word rhymes with 'cat'?",
+        "options": ["Dog", "Bat", "Sun", "Tree"],
+        "answer": "Bat",
+        "difficulty": "easy"
+      }
+    ],
+    "hindi": [
+      {
+        "id": "c2_h_1",
+        "question": "हिंदी में 'School' को क्या कहते हैं?",
+        "options": ["बाजार", "विद्यालय", "अस्पताल", "मंदिर"],
+        "answer": "विद्यालय",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_2",
+        "question": "'आकाश' का मतलब क्या है?",
+        "options": ["Earth", "Water", "Sky", "Fire"],
+        "answer": "Sky",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_3",
+        "question": "हिंदी में 'व्यंजन' कितने होते हैं?",
+        "options": ["30", "33", "36", "39"],
+        "answer": "33",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_h_4",
+        "question": "'नदी' का मतलब क्या है?",
+        "options": ["Mountain", "River", "Lake", "Sea"],
+        "answer": "River",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_5",
+        "question": "'बड़ा' का विलोम क्या है?",
+        "options": ["लंबा", "ऊँचा", "छोटा", "मोटा"],
+        "answer": "छोटा",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_6",
+        "question": "'दिन' का विलोम क्या है?",
+        "options": ["सुबह", "रात", "शाम", "दोपहर"],
+        "answer": "रात",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_7",
+        "question": "2 को हिंदी में क्या कहते हैं?",
+        "options": ["एक", "तीन", "दो", "चार"],
+        "answer": "दो",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_8",
+        "question": "'फूल' का बहुवचन क्या है?",
+        "options": ["फूला", "फूले", "फूलें", "फूलों"],
+        "answer": "फूल",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_h_9",
+        "question": "'राजा' का स्त्रीलिंग क्या है?",
+        "options": ["राजकुमारी", "रानी", "महारानी", "देवी"],
+        "answer": "रानी",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_h_10",
+        "question": "हिंदी वर्णमाला में 'ग' के बाद कौन सा अक्षर आता है?",
+        "options": ["घ", "ख", "च", "ज"],
+        "answer": "घ",
+        "difficulty": "medium"
+      }
+    ],
+    "gk": [
+      {
+        "id": "c2_g_1",
+        "question": "What is the capital of India?",
+        "options": ["Mumbai", "Chennai", "New Delhi", "Kolkata"],
+        "answer": "New Delhi",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_2",
+        "question": "Which is the longest river in India?",
+        "options": ["Yamuna", "Ganga", "Godavari", "Brahmaputra"],
+        "answer": "Ganga",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_3",
+        "question": "What is the national flower of India?",
+        "options": ["Rose", "Sunflower", "Lotus", "Jasmine"],
+        "answer": "Lotus",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_4",
+        "question": "Independence Day is celebrated on?",
+        "options": ["26 Jan", "15 Aug", "2 Oct", "14 Nov"],
+        "answer": "15 Aug",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_5",
+        "question": "Who wrote our National Anthem?",
+        "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Rabindranath Tagore", "Subhas Bose"],
+        "answer": "Rabindranath Tagore",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_g_6",
+        "question": "Which is the smallest continent?",
+        "options": ["Europe", "Australia", "Antarctica", "Africa"],
+        "answer": "Australia",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_g_7",
+        "question": "How many states are in India?",
+        "options": ["26", "27", "28", "29"],
+        "answer": "28",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c2_g_8",
+        "question": "Which is the tallest mountain in the world?",
+        "options": ["K2", "Mount Everest", "Kangchenjunga", "Annapurna"],
+        "answer": "Mount Everest",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_9",
+        "question": "What is the national language of India?",
+        "options": ["English", "Bengali", "Hindi", "Tamil"],
+        "answer": "Hindi",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c2_g_10",
+        "question": "Children's Day is celebrated on?",
+        "options": ["2 Oct", "14 Nov", "26 Jan", "5 Sept"],
+        "answer": "14 Nov",
+        "difficulty": "easy"
+      }
+    ]
+  },
+  "class3": {
+    "math": [
+      {
+        "id": "c3_m_1",
+        "question": "What is 9 × 8?",
+        "options": ["63", "72", "81", "56"],
+        "answer": "72",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_2",
+        "question": "What is 100 - 37?",
+        "options": ["53", "63", "73", "43"],
+        "answer": "63",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_3",
+        "question": "What is 1/2 of 80?",
+        "options": ["30", "35", "40", "45"],
+        "answer": "40",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_4",
+        "question": "How many centimeters are in 1 meter?",
+        "options": ["10", "100", "1000", "10000"],
+        "answer": "100",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_5",
+        "question": "What is 7 × 6?",
+        "options": ["40", "42", "44", "48"],
+        "answer": "42",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_6",
+        "question": "What is 48 ÷ 6?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_7",
+        "question": "Which fraction is bigger: 1/2 or 1/3?",
+        "options": ["1/3", "1/2", "They are equal", "Cannot say"],
+        "answer": "1/2",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_8",
+        "question": "What is the perimeter of a square with side 5 cm?",
+        "options": ["15 cm", "20 cm", "25 cm", "10 cm"],
+        "answer": "20 cm",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_9",
+        "question": "What is 256 + 144?",
+        "options": ["390", "400", "410", "420"],
+        "answer": "400",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_m_10",
+        "question": "What is 36 ÷ 4?",
+        "options": ["7", "8", "9", "10"],
+        "answer": "9",
+        "difficulty": "medium"
+      }
+    ],
+    "science": [
+      {
+        "id": "c3_s_1",
+        "question": "What is the process by which plants make food called?",
+        "options": ["Respiration", "Digestion", "Photosynthesis", "Absorption"],
+        "answer": "Photosynthesis",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_2",
+        "question": "How many bones are in the human body?",
+        "options": ["196", "206", "216", "226"],
+        "answer": "206",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_3",
+        "question": "Which gas do plants absorb during photosynthesis?",
+        "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+        "answer": "Carbon Dioxide",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_4",
+        "question": "What is the hardest part of the human body?",
+        "options": ["Bone", "Tooth Enamel", "Nail", "Skull"],
+        "answer": "Tooth Enamel",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_5",
+        "question": "Which organ pumps blood in our body?",
+        "options": ["Lungs", "Liver", "Heart", "Kidney"],
+        "answer": "Heart",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_s_6",
+        "question": "What is water made of?",
+        "options": ["H2O", "CO2", "O2", "N2"],
+        "answer": "H2O",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_7",
+        "question": "Which planet is closest to the Sun?",
+        "options": ["Venus", "Earth", "Mars", "Mercury"],
+        "answer": "Mercury",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_8",
+        "question": "How many legs does an insect have?",
+        "options": ["4", "6", "8", "10"],
+        "answer": "6",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_9",
+        "question": "Which state of matter has no fixed shape or volume?",
+        "options": ["Solid", "Liquid", "Gas", "Plasma"],
+        "answer": "Gas",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_s_10",
+        "question": "What is the full form of CNG?",
+        "options": ["Carbon Natural Gas", "Compressed Natural Gas", "Chemical Neutral Gas", "Clean Noble Gas"],
+        "answer": "Compressed Natural Gas",
+        "difficulty": "medium"
+      }
+    ],
+    "english": [
+      {
+        "id": "c3_e_1",
+        "question": "Which is a proper noun?",
+        "options": ["City", "River", "Ganga", "Mountain"],
+        "answer": "Ganga",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_2",
+        "question": "What is the past tense of 'go'?",
+        "options": ["goed", "goes", "went", "gone"],
+        "answer": "went",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_3",
+        "question": "Which punctuation ends a question?",
+        "options": [".", "!", "?", ","],
+        "answer": "?",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_e_4",
+        "question": "Synonym of 'happy' is?",
+        "options": ["Sad", "Angry", "Joyful", "Tired"],
+        "answer": "Joyful",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_5",
+        "question": "Which sentence is in past tense?",
+        "options": ["She plays", "She will play", "She played", "She is playing"],
+        "answer": "She played",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_6",
+        "question": "Antonym of 'kind' is?",
+        "options": ["Good", "Gentle", "Cruel", "Soft"],
+        "answer": "Cruel",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_7",
+        "question": "Which is a compound word?",
+        "options": ["Running", "Football", "Beautiful", "Slowly"],
+        "answer": "Football",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_e_8",
+        "question": "Fill in: The dog ___ barking.",
+        "options": ["am", "is", "are", "were"],
+        "answer": "is",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_e_9",
+        "question": "What is the feminine of 'king'?",
+        "options": ["Prince", "Princess", "Queen", "Lady"],
+        "answer": "Queen",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_e_10",
+        "question": "What is the plural of 'child'?",
+        "options": ["childs", "childes", "children", "childrens"],
+        "answer": "children",
+        "difficulty": "medium"
+      }
+    ],
+    "hindi": [
+      {
+        "id": "c3_h_1",
+        "question": "'सूर्य' का पर्यायवाची क्या है?",
+        "options": ["चंद्र", "तारा", "रवि", "आकाश"],
+        "answer": "रवि",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_2",
+        "question": "'खुश' का विलोम क्या है?",
+        "options": ["हँसना", "प्रसन्न", "दुखी", "शांत"],
+        "answer": "दुखी",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_h_3",
+        "question": "संज्ञा किसे कहते हैं?",
+        "options": ["क्रिया के नाम को", "किसी व्यक्ति/वस्तु/स्थान के नाम को", "विशेषण को", "सर्वनाम को"],
+        "answer": "किसी व्यक्ति/वस्तु/स्थान के नाम को",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_4",
+        "question": "'गाय' का बहुवचन क्या है?",
+        "options": ["गायें", "गाया", "गाए", "गायों"],
+        "answer": "गायें",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_5",
+        "question": "'लड़का' का स्त्रीलिंग क्या है?",
+        "options": ["लड़की", "महिला", "औरत", "स्त्री"],
+        "answer": "लड़की",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_h_6",
+        "question": "इनमें से कौन सा शब्द क्रिया है?",
+        "options": ["सुंदर", "खाना", "नदी", "घर"],
+        "answer": "खाना",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_7",
+        "question": "'पानी' का पर्यायवाची क्या है?",
+        "options": ["अग्नि", "वायु", "जल", "पृथ्वी"],
+        "answer": "जल",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_h_8",
+        "question": "हिंदी दिवस कब मनाया जाता है?",
+        "options": ["14 सितंबर", "26 जनवरी", "15 अगस्त", "2 अक्टूबर"],
+        "answer": "14 सितंबर",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_9",
+        "question": "'राम ने खाना खाया' — यह किस काल में है?",
+        "options": ["वर्तमान काल", "भूतकाल", "भविष्यत काल", "सामान्य काल"],
+        "answer": "भूतकाल",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_h_10",
+        "question": "इनमें से विशेषण शब्द कौन सा है?",
+        "options": ["दौड़ना", "नदी", "सुंदर", "राम"],
+        "answer": "सुंदर",
+        "difficulty": "medium"
+      }
+    ],
+    "gk": [
+      {
+        "id": "c3_g_1",
+        "question": "Who is the Father of the Nation?",
+        "options": ["Nehru", "Patel", "Mahatma Gandhi", "Ambedkar"],
+        "answer": "Mahatma Gandhi",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_g_2",
+        "question": "Which is the largest ocean?",
+        "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+        "answer": "Pacific",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_g_3",
+        "question": "How many continents are there in the world?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_g_4",
+        "question": "Which is the smallest bone in the human body?",
+        "options": ["Fibula", "Stapes", "Patella", "Radius"],
+        "answer": "Stapes",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c3_g_5",
+        "question": "Who invented the telephone?",
+        "options": ["Edison", "Newton", "Bell", "Einstein"],
+        "answer": "Bell",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_g_6",
+        "question": "What is the currency of India?",
+        "options": ["Dollar", "Pound", "Rupee", "Euro"],
+        "answer": "Rupee",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_g_7",
+        "question": "Which is the largest country by area?",
+        "options": ["India", "USA", "China", "Russia"],
+        "answer": "Russia",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_g_8",
+        "question": "What does the United Nations do?",
+        "options": ["Sell goods", "Promote world peace", "Build roads", "Print money"],
+        "answer": "Promote world peace",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c3_g_9",
+        "question": "The Sun rises in which direction?",
+        "options": ["West", "North", "South", "East"],
+        "answer": "East",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c3_g_10",
+        "question": "Which is the hardest natural substance?",
+        "options": ["Gold", "Iron", "Diamond", "Quartz"],
+        "answer": "Diamond",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  "class4": {
+    "math": [
+      {
+        "id": "c4_m_1",
+        "question": "What is 15% of 200?",
+        "options": ["20", "25", "30", "35"],
+        "answer": "30",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_2",
+        "question": "What is the area of a rectangle with length 8 cm and breadth 5 cm?",
+        "options": ["35 sq cm", "40 sq cm", "45 sq cm", "30 sq cm"],
+        "answer": "40 sq cm",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_3",
+        "question": "What is 144 ÷ 12?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "12",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_4",
+        "question": "What is the LCM of 4 and 6?",
+        "options": ["8", "12", "16", "24"],
+        "answer": "12",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_5",
+        "question": "What is 2³ (2 to the power 3)?",
+        "options": ["4", "6", "8", "10"],
+        "answer": "8",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_6",
+        "question": "Simplify: 3/6",
+        "options": ["1/3", "1/2", "2/3", "3/4"],
+        "answer": "1/2",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_7",
+        "question": "What is 25 × 4?",
+        "options": ["90", "95", "100", "105"],
+        "answer": "100",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_m_8",
+        "question": "How many degrees in a right angle?",
+        "options": ["45°", "60°", "90°", "180°"],
+        "answer": "90°",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_m_9",
+        "question": "What is the HCF of 12 and 18?",
+        "options": ["3", "6", "9", "12"],
+        "answer": "6",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_m_10",
+        "question": "What is 0.5 as a fraction?",
+        "options": ["1/4", "1/3", "1/2", "3/4"],
+        "answer": "1/2",
+        "difficulty": "medium"
+      }
+    ],
+    "science": [
+      {
+        "id": "c4_s_1",
+        "question": "What is the chemical formula of common salt?",
+        "options": ["KCl", "NaCl", "CaCl2", "MgCl2"],
+        "answer": "NaCl",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_2",
+        "question": "Which is the largest planet in our solar system?",
+        "options": ["Saturn", "Uranus", "Neptune", "Jupiter"],
+        "answer": "Jupiter",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_3",
+        "question": "What is the speed of light?",
+        "options": ["3×10⁶ m/s", "3×10⁷ m/s", "3×10⁸ m/s", "3×10⁹ m/s"],
+        "answer": "3×10⁸ m/s",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c4_s_4",
+        "question": "Which vitamin is produced by sunlight in our skin?",
+        "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+        "answer": "Vitamin D",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_5",
+        "question": "What is the boiling point of water?",
+        "options": ["90°C", "95°C", "100°C", "105°C"],
+        "answer": "100°C",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_s_6",
+        "question": "Which part of the cell controls its activities?",
+        "options": ["Cell wall", "Cell membrane", "Nucleus", "Cytoplasm"],
+        "answer": "Nucleus",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_7",
+        "question": "What is the function of the kidney?",
+        "options": ["Pump blood", "Filter waste from blood", "Digest food", "Control breathing"],
+        "answer": "Filter waste from blood",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_8",
+        "question": "Which metal is liquid at room temperature?",
+        "options": ["Iron", "Gold", "Mercury", "Silver"],
+        "answer": "Mercury",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_9",
+        "question": "Force = Mass × ?",
+        "options": ["Speed", "Distance", "Acceleration", "Time"],
+        "answer": "Acceleration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_s_10",
+        "question": "How long does Earth take to revolve around the Sun?",
+        "options": ["24 hours", "30 days", "365 days", "366 days"],
+        "answer": "365 days",
+        "difficulty": "easy"
+      }
+    ],
+    "english": [
+      {
+        "id": "c4_e_1",
+        "question": "Which is a conjunction?",
+        "options": ["Quickly", "Beautiful", "And", "Jumped"],
+        "answer": "And",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_2",
+        "question": "What is the past participle of 'write'?",
+        "options": ["wrote", "writing", "written", "writes"],
+        "answer": "written",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_3",
+        "question": "Which sentence uses the passive voice?",
+        "options": ["She baked a cake", "A cake was baked by her", "She bakes cakes", "She will bake a cake"],
+        "answer": "A cake was baked by her",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_4",
+        "question": "Synonym of 'brave' is?",
+        "options": ["Coward", "Timid", "Courageous", "Weak"],
+        "answer": "Courageous",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_5",
+        "question": "Which is a preposition?",
+        "options": ["Run", "Under", "Happy", "Quickly"],
+        "answer": "Under",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_6",
+        "question": "What type of sentence is 'What a beautiful day!'?",
+        "options": ["Declarative", "Interrogative", "Imperative", "Exclamatory"],
+        "answer": "Exclamatory",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_7",
+        "question": "What is the plural of 'mouse'?",
+        "options": ["mouses", "mousse", "mice", "mouse"],
+        "answer": "mice",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_8",
+        "question": "Antonym of 'ancient' is?",
+        "options": ["Old", "Modern", "Historic", "Medieval"],
+        "answer": "Modern",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_9",
+        "question": "Which is an adverb?",
+        "options": ["Beautiful", "Quickly", "Table", "Run"],
+        "answer": "Quickly",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_e_10",
+        "question": "What is the superlative of 'good'?",
+        "options": ["gooder", "more good", "better", "best"],
+        "answer": "best",
+        "difficulty": "medium"
+      }
+    ],
+    "hindi": [
+      {
+        "id": "c4_h_1",
+        "question": "मुहावरा 'नौ दो ग्यारह होना' का अर्थ क्या है?",
+        "options": ["गणित करना", "भाग जाना", "11 बजना", "नौ बजना"],
+        "answer": "भाग जाना",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c4_h_2",
+        "question": "'वर्षा' का पर्यायवाची क्या है?",
+        "options": ["धूप", "बरसात", "बर्फ", "ओस"],
+        "answer": "बरसात",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_3",
+        "question": "क्रिया के कितने काल होते हैं?",
+        "options": ["2", "3", "4", "5"],
+        "answer": "3",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_4",
+        "question": "'आसमान' का विलोम क्या है?",
+        "options": ["धरती", "समुद्र", "पहाड़", "नदी"],
+        "answer": "धरती",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_h_5",
+        "question": "'रामचरितमानस' के रचयिता कौन हैं?",
+        "options": ["कबीर", "मीराबाई", "तुलसीदास", "सूरदास"],
+        "answer": "तुलसीदास",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_6",
+        "question": "सर्वनाम का उदाहरण कौन सा है?",
+        "options": ["राम", "सुंदर", "वह", "खाना"],
+        "answer": "वह",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_7",
+        "question": "'प्रसन्न' का विलोम क्या है?",
+        "options": ["खुश", "हँसमुख", "उदास", "शांत"],
+        "answer": "उदास",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_8",
+        "question": "लिंग के कितने भेद होते हैं?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_h_9",
+        "question": "संधि-विच्छेद: 'महेश' = ?",
+        "options": ["मह + ईश", "महा + ईश", "महा + इश", "मह + इश"],
+        "answer": "महा + ईश",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c4_h_10",
+        "question": "'मित्र' का विलोम क्या है?",
+        "options": ["साथी", "शत्रु", "भाई", "दोस्त"],
+        "answer": "शत्रु",
+        "difficulty": "medium"
+      }
+    ],
+    "gk": [
+      {
+        "id": "c4_g_1",
+        "question": "Who was the first Prime Minister of India?",
+        "options": ["Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad", "B.R. Ambedkar"],
+        "answer": "Jawaharlal Nehru",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_g_2",
+        "question": "Which is the deepest ocean in the world?",
+        "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+        "answer": "Pacific",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_g_3",
+        "question": "Who invented the light bulb?",
+        "options": ["Newton", "Bell", "Edison", "Einstein"],
+        "answer": "Edison",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_g_4",
+        "question": "What is the full form of NASA?",
+        "options": [
+          "National Aeronautics and Space Administration",
+          "National Air and Science Authority",
+          "Natural Astronomy and Space Agency",
+          "None of these"
+        ],
+        "answer": "National Aeronautics and Space Administration",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_g_5",
+        "question": "Which is the smallest country in the world?",
+        "options": ["Monaco", "San Marino", "Vatican City", "Liechtenstein"],
+        "answer": "Vatican City",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_g_6",
+        "question": "Which gas is most abundant in Earth's atmosphere?",
+        "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+        "answer": "Nitrogen",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c4_g_7",
+        "question": "Mahatma Gandhi was born on?",
+        "options": ["2 Oct 1869", "15 Aug 1947", "26 Jan 1950", "14 Nov 1889"],
+        "answer": "2 Oct 1869",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c4_g_8",
+        "question": "Which is the longest wall in the world?",
+        "options": ["Wall of India", "Berlin Wall", "Great Wall of China", "Hadrian's Wall"],
+        "answer": "Great Wall of China",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_g_9",
+        "question": "How many planets are in our Solar System?",
+        "options": ["7", "8", "9", "10"],
+        "answer": "8",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c4_g_10",
+        "question": "Which is the national game of India?",
+        "options": ["Cricket", "Hockey", "Football", "Kabaddi"],
+        "answer": "Hockey",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  "class5": {
+    "math": [
+      {
+        "id": "c5_m_1",
+        "question": "What is √144?",
+        "options": ["11", "12", "13", "14"],
+        "answer": "12",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_2",
+        "question": "A train travels at 60 km/h for 2 hours. How far does it go?",
+        "options": ["100 km", "110 km", "120 km", "130 km"],
+        "answer": "120 km",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_3",
+        "question": "What is 20% of 500?",
+        "options": ["80", "90", "100", "110"],
+        "answer": "100",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_4",
+        "question": "What is the volume of a cube with side 3 cm?",
+        "options": ["9 cm³", "18 cm³", "27 cm³", "36 cm³"],
+        "answer": "27 cm³",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_5",
+        "question": "What is 5! (5 factorial)?",
+        "options": ["60", "100", "120", "150"],
+        "answer": "120",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_m_6",
+        "question": "If x + 5 = 12, what is x?",
+        "options": ["5", "6", "7", "8"],
+        "answer": "7",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_7",
+        "question": "What is the ratio 15:25 in simplest form?",
+        "options": ["1:2", "2:3", "3:5", "3:4"],
+        "answer": "3:5",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_8",
+        "question": "A shopkeeper sells an item for ₹120, buying it at ₹100. What is the profit%?",
+        "options": ["10%", "15%", "20%", "25%"],
+        "answer": "20%",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_9",
+        "question": "What is the circumference of a circle with radius 7 cm? (π = 22/7)",
+        "options": ["42 cm", "44 cm", "46 cm", "48 cm"],
+        "answer": "44 cm",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_m_10",
+        "question": "If 2x = 16, what is x?",
+        "options": ["6", "7", "8", "9"],
+        "answer": "8",
+        "difficulty": "medium"
+      }
+    ],
+    "science": [
+      {
+        "id": "c5_s_1",
+        "question": "What is Newton's First Law of Motion also called?",
+        "options": ["Law of Energy", "Law of Inertia", "Law of Gravity", "Law of Motion"],
+        "answer": "Law of Inertia",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_2",
+        "question": "What is the atomic number of Carbon?",
+        "options": ["4", "6", "8", "12"],
+        "answer": "6",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_3",
+        "question": "Which part of the brain controls balance?",
+        "options": ["Cerebrum", "Cerebellum", "Medulla", "Hypothalamus"],
+        "answer": "Cerebellum",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_s_4",
+        "question": "DNA stands for?",
+        "options": ["Deoxyribose Nucleic Acid", "Deoxyribonucleic Acid", "Dynamic Nucleic Acid", "Dual Nucleic Agent"],
+        "answer": "Deoxyribonucleic Acid",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_s_5",
+        "question": "What is the unit of electric current?",
+        "options": ["Volt", "Watt", "Ampere", "Ohm"],
+        "answer": "Ampere",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_6",
+        "question": "Which organ produces insulin in our body?",
+        "options": ["Liver", "Kidney", "Pancreas", "Heart"],
+        "answer": "Pancreas",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_7",
+        "question": "What is the process of conversion of solid to gas called?",
+        "options": ["Evaporation", "Condensation", "Sublimation", "Melting"],
+        "answer": "Sublimation",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_s_8",
+        "question": "Which gas is used in fire extinguishers?",
+        "options": ["Oxygen", "Hydrogen", "Carbon Dioxide", "Nitrogen"],
+        "answer": "Carbon Dioxide",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_9",
+        "question": "What is the SI unit of force?",
+        "options": ["Joule", "Newton", "Pascal", "Watt"],
+        "answer": "Newton",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_s_10",
+        "question": "Who proposed the Theory of Evolution?",
+        "options": ["Newton", "Einstein", "Darwin", "Mendel"],
+        "answer": "Darwin",
+        "difficulty": "medium"
+      }
+    ],
+    "english": [
+      {
+        "id": "c5_e_1",
+        "question": "Identify the figure of speech: 'The world is a stage.'",
+        "options": ["Simile", "Metaphor", "Personification", "Alliteration"],
+        "answer": "Metaphor",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_2",
+        "question": "Which is a complex sentence?",
+        "options": ["She ran fast.", "She ran and she won.", "She won because she worked hard.", "She ran; she won."],
+        "answer": "She won because she worked hard.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_3",
+        "question": "What is the meaning of 'ubiquitous'?",
+        "options": ["Rare", "Present everywhere", "Unique", "Invisible"],
+        "answer": "Present everywhere",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_e_4",
+        "question": "Which is a homophone of 'knight'?",
+        "options": ["night", "might", "light", "sight"],
+        "answer": "night",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_5",
+        "question": "Change to indirect speech: He said, 'I am happy.'",
+        "options": ["He said that he is happy.", "He said that he was happy.", "He told he was happy.", "He says he is happy."],
+        "answer": "He said that he was happy.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_e_6",
+        "question": "Antonym of 'benevolent' is?",
+        "options": ["Kind", "Malevolent", "Generous", "Helpful"],
+        "answer": "Malevolent",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_e_7",
+        "question": "Which sentence has an error? ",
+        "options": ["She doesn't know.", "He don't know.", "They don't know.", "We don't know."],
+        "answer": "He don't know.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_8",
+        "question": "What is the gerund in: 'Swimming is good for health.'?",
+        "options": ["good", "health", "Swimming", "for"],
+        "answer": "Swimming",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_9",
+        "question": "Prefix 'mis' means?",
+        "options": ["Before", "Wrongly", "Again", "Not"],
+        "answer": "Wrongly",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_e_10",
+        "question": "Which is the correct spelling?",
+        "options": ["Accomodation", "Accommodation", "Acommodation", "Accomadation"],
+        "answer": "Accommodation",
+        "difficulty": "medium"
+      }
+    ],
+    "hindi": [
+      {
+        "id": "c5_h_1",
+        "question": "'अग्नि' का पर्यायवाची क्या है?",
+        "options": ["पवन", "जल", "आग", "धरती"],
+        "answer": "आग",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c5_h_2",
+        "question": "उपसर्ग 'अ' का अर्थ क्या है?",
+        "options": ["साथ", "नहीं/विपरीत", "अधिक", "पहले"],
+        "answer": "नहीं/विपरीत",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_3",
+        "question": "काव्य में 'श्रृंगार रस' किस भाव से संबंधित है?",
+        "options": ["वीर", "प्रेम", "करुणा", "क्रोध"],
+        "answer": "प्रेम",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_h_4",
+        "question": "मुहावरा 'आँखें चार होना' का अर्थ?",
+        "options": ["बहुत देखना", "प्यार होना", "लड़ाई होना", "आँखें खराब होना"],
+        "answer": "प्यार होना",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_h_5",
+        "question": "'राष्ट्र' का विशेषण क्या होगा?",
+        "options": ["राष्ट्रीय", "राष्ट्रवाद", "राष्ट्रता", "राष्ट्रिक"],
+        "answer": "राष्ट्रीय",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_6",
+        "question": "संधि: 'देव + आलय' = ?",
+        "options": ["देवालय", "देवाआलय", "देव आलय", "देवलाय"],
+        "answer": "देवालय",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_7",
+        "question": "'मुंशी प्रेमचंद' को किस नाम से जाना जाता है?",
+        "options": ["उपन्यास सम्राट", "कवि सम्राट", "नाटक सम्राट", "गद्य सम्राट"],
+        "answer": "उपन्यास सम्राट",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_8",
+        "question": "वाक्य के कितने अंग होते हैं?",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_9",
+        "question": "'श्वेत' का अर्थ क्या है?",
+        "options": ["काला", "लाल", "सफ़ेद", "पीला"],
+        "answer": "सफ़ेद",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_h_10",
+        "question": "'गुलाब' किस भाषा का शब्द है?",
+        "options": ["संस्कृत", "अरबी-फारसी", "अंग्रेजी", "तमिल"],
+        "answer": "अरबी-फारसी",
+        "difficulty": "hard"
+      }
+    ],
+    "gk": [
+      {
+        "id": "c5_g_1",
+        "question": "Who is known as the 'Missile Man of India'?",
+        "options": ["Homi Bhabha", "Vikram Sarabhai", "APJ Abdul Kalam", "C.V. Raman"],
+        "answer": "APJ Abdul Kalam",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_g_2",
+        "question": "Which Indian won the Nobel Prize for Physics in 1930?",
+        "options": ["APJ Abdul Kalam", "Homi Bhabha", "C.V. Raman", "Satyendra Bose"],
+        "answer": "C.V. Raman",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_g_3",
+        "question": "What does the 'G' in 'G20' stand for?",
+        "options": ["Global", "Government", "Group", "General"],
+        "answer": "Group",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_g_4",
+        "question": "Which is the largest desert in the world?",
+        "options": ["Sahara", "Arabian", "Gobi", "Antarctic"],
+        "answer": "Antarctic",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_g_5",
+        "question": "India launched its first satellite 'Aryabhatta' in which year?",
+        "options": ["1972", "1975", "1980", "1969"],
+        "answer": "1975",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_g_6",
+        "question": "Who wrote the book 'Discovery of India'?",
+        "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Subhas Bose", "Rabindranath Tagore"],
+        "answer": "Jawaharlal Nehru",
+        "difficulty": "medium"
+      },
+      {
+        "id": "c5_g_7",
+        "question": "ISRO stands for?",
+        "options": [
+          "Indian Space Research Organisation",
+          "International Space Research Organisation",
+          "Indian Scientific Research Organisation",
+          "Indian Space Rocket Organisation"
+        ],
+        "answer": "Indian Space Research Organisation",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c5_g_8",
+        "question": "Which Article of the Indian Constitution abolishes untouchability?",
+        "options": ["Article 12", "Article 17", "Article 21", "Article 32"],
+        "answer": "Article 17",
+        "difficulty": "hard"
+      },
+      {
+        "id": "c5_g_9",
+        "question": "Which country hosted the 2024 Olympics?",
+        "options": ["USA", "Japan", "France", "Australia"],
+        "answer": "France",
+        "difficulty": "easy"
+      },
+      {
+        "id": "c5_g_10",
+        "question": "Who was the first woman to go to space?",
+        "options": ["Kalpana Chawla", "Valentina Tereshkova", "Sally Ride", "Mae Jemison"],
+        "answer": "Valentina Tereshkova",
+        "difficulty": "hard"
+      }
+    ]
+  }
+}
