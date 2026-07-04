@@ -3,10 +3,10 @@ const cors = require('cors');
 const { createProxyMiddleware } = require('http-proxy-middleware');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
-const QUESTION_SERVICE = 'http://localhost:3001';
-const SESSION_SERVICE  = 'http://localhost:3002';
+const QUESTION_SERVICE = 'https://mcq-question-service.onrender.com';
+const SESSION_SERVICE  = 'https://mcq-session-service.onrender.com';
 
 // ── CORS: allow all origins so TV app / phone can connect ──
 app.use(cors());
