@@ -55,16 +55,34 @@ app.get('/', (_req, res) => {
 });
 
 // ──────────────────────────────────────────
-// GET /health  — Gateway health check
+// GET /health  — Combined health check
+// Pings all downstream services and reports
 // ──────────────────────────────────────────
-app.get('/health', (_req, res) => {
-  res.json({
-    gateway: 'ok',
-    port: PORT,
-    services: {
-      questionService: QUESTION_SERVICE,
-      sessionService: SESSION_SERVICE
+app.get('/health', async (_req, res) => {
+  const checkService = async (name, url) => {
+    const start = Date.now();
+    try {
+      const response = await fetch(`${url}/health`, { signal: AbortSignal.timeout(5000) });
+      const data = await response.json();
+      return { name, status: 'ok', url, responseTimeMs: Date.now() - start, detail: data };
+    } catch (err) {
+      return { name, status: 'down', url, responseTimeMs: Date.now() - start, error: err.message };
     }
+  };
+
+  const [questionHealth, sessionHealth] = await Promise.all([
+    checkService('question-service', QUESTION_SERVICE),
+    checkService('session-service', SESSION_SERVICE)
+  ]);
+
+  const allOk = questionHealth.status === 'ok' && sessionHealth.status === 'ok';
+
+  res.status(allOk ? 200 : 503).json({
+    gateway: 'ok',
+    overallStatus: allOk ? 'healthy' : 'degraded',
+    timestamp: new Date().toISOString(),
+    uptime: `${Math.floor(process.uptime())}s`,
+    services: [questionHealth, sessionHealth]
   });
 });
 
